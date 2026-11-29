@@ -19,4 +19,4 @@ To święto uchwalone przez Zgromadzenie Ogólne ONA w 1977 roku, a jego celem j
 ---
 
 
-*Last updated: 2026-11-29 03:44:54 Europe/Warsaw*
+*Last updated: 2026-11-29 04:25:00 Europe/Warsaw*
