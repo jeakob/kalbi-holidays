@@ -1,22 +1,38 @@
 # 🎉 Today's Unusual Holidays
 
-**November 30, 2026**
+**December 01, 2026**
 
-## Dzień Białych Skarpetek
+## Światowy Dzień AIDS
 
-Białe skarpetki w niektórych kręgach są wręcz kultowe, a w parze z sandałami prezentują się jak milion dolarów. Dziś warto uczcić święto w jedyny słuszny sposób! Nie trzeba jednak zakładać sandałów, w końcu 30 listopada raczej nie ma co liczyć na letnią temperaturę:)
+Wczesne wykrycie zakażenia HIV ratuje życie. Dzięki nowoczesnym terapiom można powstrzymać rozwój wirusa i zapobiec AIDS. W Polsce można bezpłatnie i anonimowo wykonać test w punktach konsultacyjno-diagnostycznych. Równy dostęp do diagnostyki i leczenia to klucz do zatrzymania epidemii do 2030 roku.
 
-[Learn more](https://www.kalbi.pl/dzien-bialych-skarpetek)
-
----
-
-## Dzień Pamięci Wszystkich Ofiar Wojen Chemicznych
-
-Dzień Pamięci Wszystkich Ofiar Wojen Chemicznych ma na celu pielęgnowanie pamięci o osobach, które poniosły śmierć w wyniku działań wojennych z użyciem broni chemicznej. Ich los powinien przypominać nam, że wszystkie konflikty, w których giną ludzie są złe i kraje powinny dbać o zachowanie pokoju.
-
-[Learn more](https://www.kalbi.pl/dzien-pamieci-wszystkich-ofiar-wojen-chemicznych)
+[Learn more](https://www.kalbi.pl/swiatowy-dzien-aids)
 
 ---
 
+## Światowy Dzień Puszczania Bąków
 
-*Last updated: 2026-11-30 04:52:38 Europe/Warsaw*
+Dziś jadąc autobusem albo siedząc w szkole bezkarnie możemy puścić głośnego bąka! Nikt nie będzie miał nam tego za złe.
+
+[Learn more](https://www.kalbi.pl/swiatowy-dzien-puszczania-bakow)
+
+---
+
+## Dzień Numizmatyków
+
+Miłośnicy kolekcjonowania monet nie przypadkowo świętują 1 grudnia. Właśnie tego dnia w 660 roku zmarł w Noyonie św. Eligiusz, który jest patronem złotników.
+
+[Learn more](https://www.kalbi.pl/dzien-numizmatykow)
+
+---
+
+## Dzień Jubilera
+
+Dzień Jubilera podkreśla wagę tej profesji. Każdy sprzedawca klejnotów i biżuterii musi posiąść ogromną wiedzę, aby móc doradzać klientom, dlatego w tym dniu warto docenić umiejętności i doświadczenie lokalnego jubilera. I np. wystawić mu pozytywną opinię w sieci.
+
+[Learn more](https://www.kalbi.pl/dzien-jubilera)
+
+---
+
+
+*Last updated: 2026-12-01 11:18:14 Europe/Warsaw*
