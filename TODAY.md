@@ -1,38 +1,22 @@
 # 🎉 Today's Unusual Holidays
 
-**December 01, 2026**
+**December 02, 2026**
 
-## Światowy Dzień AIDS
+## Międzynarodowy Dzień Upamiętniający Zniesienie Niewolnictwa
 
-Wczesne wykrycie zakażenia HIV ratuje życie. Dzięki nowoczesnym terapiom można powstrzymać rozwój wirusa i zapobiec AIDS. W Polsce można bezpłatnie i anonimowo wykonać test w punktach konsultacyjno-diagnostycznych. Równy dostęp do diagnostyki i leczenia to klucz do zatrzymania epidemii do 2030 roku.
+To wydarzenie upamiętnia rocznicę uchwalenie Konwencji ONZ w sprawie zwalczania handlu ludźmi i eksploatacji prostytucji 2 grudnia 1949 roku. Konwencję podpisano 21 marca 1950 roku w Lake Success w stanie Nowy Jork. Polska przystąpiła do niej dwa lata później.
 
-[Learn more](https://www.kalbi.pl/swiatowy-dzien-aids)
-
----
-
-## Światowy Dzień Puszczania Bąków
-
-Dziś jadąc autobusem albo siedząc w szkole bezkarnie możemy puścić głośnego bąka! Nikt nie będzie miał nam tego za złe.
-
-[Learn more](https://www.kalbi.pl/swiatowy-dzien-puszczania-bakow)
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-upamietniajacy-zniesienie-niewolnictwa)
 
 ---
 
-## Dzień Numizmatyków
+## Dzień Placków
 
-Miłośnicy kolekcjonowania monet nie przypadkowo świętują 1 grudnia. Właśnie tego dnia w 660 roku zmarł w Noyonie św. Eligiusz, który jest patronem złotników.
+Dzień Placków to możliwość jedzenia ich w każdej wersji, czyli na słodko, na słono, z sosem i suche oraz w wielu innych kompilacjach. Placki są pyszną i tanią potrawą, a w ich dzień można zjeść ich niebotyczne ilości.
 
-[Learn more](https://www.kalbi.pl/dzien-numizmatykow)
-
----
-
-## Dzień Jubilera
-
-Dzień Jubilera podkreśla wagę tej profesji. Każdy sprzedawca klejnotów i biżuterii musi posiąść ogromną wiedzę, aby móc doradzać klientom, dlatego w tym dniu warto docenić umiejętności i doświadczenie lokalnego jubilera. I np. wystawić mu pozytywną opinię w sieci.
-
-[Learn more](https://www.kalbi.pl/dzien-jubilera)
+[Learn more](https://www.kalbi.pl/dzien-plackow)
 
 ---
 
 
-*Last updated: 2026-12-01 12:24:20 Europe/Warsaw*
+*Last updated: 2026-12-02 18:07:47 Europe/Warsaw*
