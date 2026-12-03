@@ -1,22 +1,22 @@
 # 🎉 Today's Unusual Holidays
 
-**December 02, 2026**
+**December 03, 2026**
 
-## Międzynarodowy Dzień Upamiętniający Zniesienie Niewolnictwa
+## Międzynarodowy Dzień Osób Niepełnosprawnych
 
-To wydarzenie upamiętnia rocznicę uchwalenie Konwencji ONZ w sprawie zwalczania handlu ludźmi i eksploatacji prostytucji 2 grudnia 1949 roku. Konwencję podpisano 21 marca 1950 roku w Lake Success w stanie Nowy Jork. Polska przystąpiła do niej dwa lata później.
+Celem święta ustanowionego przez Zgromadzenie Ogólne ONZ w 1992 roku jest przybliżenie społeczeństwu problemów osób niepełnosprawnych. Chodzi tu zarówno o pomoc we włączeniu tej grupy w społeczne życie jak i choćby kwestie dotyczące barier architektonicznych.
 
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-upamietniajacy-zniesienie-niewolnictwa)
-
----
-
-## Dzień Placków
-
-Dzień Placków to możliwość jedzenia ich w każdej wersji, czyli na słodko, na słono, z sosem i suche oraz w wielu innych kompilacjach. Placki są pyszną i tanią potrawą, a w ich dzień można zjeść ich niebotyczne ilości.
-
-[Learn more](https://www.kalbi.pl/dzien-plackow)
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-osob-niepelnosprawnych)
 
 ---
 
+## Dzień Naftowca i Gazownika
 
-*Last updated: 2026-12-02 18:57:36 Europe/Warsaw*
+Wiele osób za pewnik uznaje to, że ma w domu ogrzewanie oraz może jeździć codziennie do pracy samochodem napędzanym benzyną. Jednak nie byłoby to możliwe gdyby nie praca osób, które obchodzą swoje święto w Dzień Naftowca i Gazownika. W tym dniu wszyscy powinniśmy docenić ludzi, którzy ciężko pracują w przemyśle naftowym i gazowym.
+
+[Learn more](https://www.kalbi.pl/dzien-naftowca-i-gazownika)
+
+---
+
+
+*Last updated: 2026-12-03 22:16:04 Europe/Warsaw*
