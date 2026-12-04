@@ -1,22 +1,38 @@
 # 🎉 Today's Unusual Holidays
 
-**December 03, 2026**
+**December 04, 2026**
 
-## Międzynarodowy Dzień Osób Niepełnosprawnych
+## Dzień Górnika
 
-Celem święta ustanowionego przez Zgromadzenie Ogólne ONZ w 1992 roku jest przybliżenie społeczeństwu problemów osób niepełnosprawnych. Chodzi tu zarówno o pomoc we włączeniu tej grupy w społeczne życie jak i choćby kwestie dotyczące barier architektonicznych.
+Barbórka to jedno z najbardziej znanych i hucznie obchodzonych świąt w naszym kraju. Wypada 4 grudnia, w dzień św. Barbary z Nikomedii patronki dobrej śmierci i trudnej pracy. Dziś wszystkim górnikom warto życzyć przede wszystkim szczęścia, bo przecież każdego dnia ryzykują swoje życie.
 
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-osob-niepelnosprawnych)
-
----
-
-## Dzień Naftowca i Gazownika
-
-Wiele osób za pewnik uznaje to, że ma w domu ogrzewanie oraz może jeździć codziennie do pracy samochodem napędzanym benzyną. Jednak nie byłoby to możliwe gdyby nie praca osób, które obchodzą swoje święto w Dzień Naftowca i Gazownika. W tym dniu wszyscy powinniśmy docenić ludzi, którzy ciężko pracują w przemyśle naftowym i gazowym.
-
-[Learn more](https://www.kalbi.pl/dzien-naftowca-i-gazownika)
+[Learn more](https://www.kalbi.pl/dzien-gornika)
 
 ---
 
+## Święto Wojsk Rakietowych i Artylerii
 
-*Last updated: 2026-12-03 22:55:29 Europe/Warsaw*
+W interesie wszystkich obywateli jest, by żołnierze tych formacji byli dobrze wyszkoleni i zaopatrzeni. Jeśli do boju posyła się wojska rakietowe i artylerię, to znak że sytuacja jest naprawdę poważna. 4 grudnia warto życzyć im samych sukcesów.
+
+[Learn more](https://www.kalbi.pl/swieto-wojsk-rakietowych-i-artylerii)
+
+---
+
+## Międzynarodowy Dzień Geparda
+
+Gepard to jeden z wielu gatunków zwierząt  zagrożonych wyginięciem. W Międzynarodowym Dniu Geparda organizacje prozwierzęce robią wszystko, aby dotrzeć z tą informacją do jak największej liczby osób, aby wzrastała świadomość, że jeśli dalej będziemy tak ekspansywnie żyć na planecie to zostaniemy na niej sami.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-geparda)
+
+---
+
+## Dzień Sztucznego Futra
+
+Obecnie wiele firm zrezygnowało z futer naturalnych zastępując je sztucznymi odpowiednikami. Dzień Sztucznego Futra ma podkreślić fakt, że hodowanie i zabijanie zwierząt dla ich okrywy włosowej jest zwykłą fanaberią i nie powinno miec miejsca w XXI wieku, kiedy zamienniki wyglądają zwykle lepiej nić futro naturalne.
+
+[Learn more](https://www.kalbi.pl/dzien-sztucznego-futra)
+
+---
+
+
+*Last updated: 2026-12-04 11:52:21 Europe/Warsaw*
