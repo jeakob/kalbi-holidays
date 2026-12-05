@@ -1,38 +1,36 @@
 # 🎉 Today's Unusual Holidays
 
-**December 04, 2026**
+**December 05, 2026**
 
-## Dzień Górnika
+## Międzynarodowy Dzień Wolontariusza
 
-Barbórka to jedno z najbardziej znanych i hucznie obchodzonych świąt w naszym kraju. Wypada 4 grudnia, w dzień św. Barbary z Nikomedii patronki dobrej śmierci i trudnej pracy. Dziś wszystkim górnikom warto życzyć przede wszystkim szczęścia, bo przecież każdego dnia ryzykują swoje życie.
-
-[Learn more](https://www.kalbi.pl/dzien-gornika)
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-wolontariusza)
 
 ---
 
-## Święto Wojsk Rakietowych i Artylerii
+## Światowy Dzień Gleby
 
-W interesie wszystkich obywateli jest, by żołnierze tych formacji byli dobrze wyszkoleni i zaopatrzeni. Jeśli do boju posyła się wojska rakietowe i artylerię, to znak że sytuacja jest naprawdę poważna. 4 grudnia warto życzyć im samych sukcesów.
+Gleba jest kluczowym komponentem środowiska przyrodniczego i niezbędnym czynnikiem do przetrwania i dobrobytu ludzkości. Z tej okazji Międzynarodowa Unia Towarzystw Gleboznawczych w 2002 roku ustanowiła Światowy Dzień Gleby. Data obchodów pokrywa się z urodzinami króla Tajlandii Bhumibola Adulyadeja, który ma duże zasługi w temacie ochrony gleb oraz rozwoju rolnictwa.
 
-[Learn more](https://www.kalbi.pl/swieto-wojsk-rakietowych-i-artylerii)
-
----
-
-## Międzynarodowy Dzień Geparda
-
-Gepard to jeden z wielu gatunków zwierząt  zagrożonych wyginięciem. W Międzynarodowym Dniu Geparda organizacje prozwierzęce robią wszystko, aby dotrzeć z tą informacją do jak największej liczby osób, aby wzrastała świadomość, że jeśli dalej będziemy tak ekspansywnie żyć na planecie to zostaniemy na niej sami.
-
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-geparda)
+[Learn more](https://www.kalbi.pl/swiatowy-dzien-gleby)
 
 ---
 
-## Dzień Sztucznego Futra
+## Dzień Ninja
 
-Obecnie wiele firm zrezygnowało z futer naturalnych zastępując je sztucznymi odpowiednikami. Dzień Sztucznego Futra ma podkreślić fakt, że hodowanie i zabijanie zwierząt dla ich okrywy włosowej jest zwykłą fanaberią i nie powinno miec miejsca w XXI wieku, kiedy zamienniki wyglądają zwykle lepiej nić futro naturalne.
+To inicjatywa sieci fastfoodowej Ninja Burger, która swoje zamówienia realizuje z prędkością Ninja. Święto wymyślone w 2003 roku obchodzone jest na cześć filmu „Ostatni Samuraj” z Tomem Cruisem, który miał premierę 5 grudnia 2003 roku (w USA). Jak obchodzić święto? Ubieraj się jak ninja, mów jak ninja, chodź jak ninja! Warto tez wypożyczyć film z japońskimi wojownikami.
 
-[Learn more](https://www.kalbi.pl/dzien-sztucznego-futra)
+[Learn more](https://www.kalbi.pl/dzien-ninja)
+
+---
+
+## Dzień Marynarza Śródlądowego
+
+Marynarz to bardzo ważny zawód z perspektywy każdego obywatela. Drogą morską przewozi się przecież żywność, paliwo czy inne towary. Warto więc dziś podziękować wszystkim marynarzom za to że z poświęceniem wykonują swoje obowiązki, bo wiąże się to choćby z długą rozłąką z rodziną.
+
+[Learn more](https://www.kalbi.pl/dzien-marynarza-srodladowego)
 
 ---
 
 
-*Last updated: 2026-12-04 12:23:09 Europe/Warsaw*
+*Last updated: 2026-12-05 04:14:17 Europe/Warsaw*
