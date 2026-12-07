@@ -1,22 +1,14 @@
 # 🎉 Today's Unusual Holidays
 
-**December 06, 2026**
+**December 07, 2026**
 
-## Dzień Anioła
+## Międzynarodowy Dzień Lotnictwa Cywilnego
 
-Dzień Anioła to okazja, aby przypomnieć o mitycznych i biblijnych posłańcach. Nie wszyscy z nich to bohaterowie pozytywni, ale dla ogółu społeczeństwa zawsze będą dobrymi duchami strzegącymi naszego spokoju.
+To święto upamiętnia podpisanie Konwencji Międzynarodowego Lotnictwa Cywilnego w Chicago 7 grudnia 1944 roku. Pierwsze obchody miały miejsce 50 lat po tym wydarzeniu. Celem Organizacji Międzynarodowego Lotnictwa Cywilnego, która zainicjowała to święto , jest zwrócenie uwagi opinii publicznej na osiągnięcia międzynarodowego lotnictwa cywilnego.
 
-[Learn more](https://www.kalbi.pl/dzien-aniola)
-
----
-
-## Dzień Lombardów
-
-Dzień Lombardów nie jest zbyt chlubnym świętem, bo dotyczy pożyczek branych pod zastaw za wartościowe przedmioty. Ta forma pozyskiwania środków pieniężnych coraz bardziej traci na popularności mimo promocji takich jak własna data w kalendarzu.
-
-[Learn more](https://www.kalbi.pl/dzien-lombardow)
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-lotnictwa-cywilnego)
 
 ---
 
 
-*Last updated: 2026-12-06 03:53:51 Europe/Warsaw*
+*Last updated: 2026-12-07 03:57:04 Europe/Warsaw*
