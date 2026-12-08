@@ -1,14 +1,14 @@
 # 🎉 Today's Unusual Holidays
 
-**December 07, 2026**
+**December 08, 2026**
 
-## Międzynarodowy Dzień Lotnictwa Cywilnego
+## Dzień Kupca
 
-To święto upamiętnia podpisanie Konwencji Międzynarodowego Lotnictwa Cywilnego w Chicago 7 grudnia 1944 roku. Pierwsze obchody miały miejsce 50 lat po tym wydarzeniu. Celem Organizacji Międzynarodowego Lotnictwa Cywilnego, która zainicjowała to święto , jest zwrócenie uwagi opinii publicznej na osiągnięcia międzynarodowego lotnictwa cywilnego.
+To święto ustanowiono dawno temu, jeszcze przed II wojną światową - podczas pielgrzymki kupców na Jasną Górę w 1937 roku. Jednak z powodu niechęci władz PRL na stałe obchodzimy je dopiero od 1989 roku. W święto kupców wypada im życzyć dobrego zarobku!
 
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-lotnictwa-cywilnego)
+[Learn more](https://www.kalbi.pl/dzien-kupca)
 
 ---
 
 
-*Last updated: 2026-12-07 03:57:04 Europe/Warsaw*
+*Last updated: 2026-12-08 08:21:23 Europe/Warsaw*
