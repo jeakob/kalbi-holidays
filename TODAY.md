@@ -1,14 +1,38 @@
 # 🎉 Today's Unusual Holidays
 
-**December 08, 2026**
+**December 09, 2026**
 
-## Dzień Kupca
+## Dzień Dziewic
 
-To święto ustanowiono dawno temu, jeszcze przed II wojną światową - podczas pielgrzymki kupców na Jasną Górę w 1937 roku. Jednak z powodu niechęci władz PRL na stałe obchodzimy je dopiero od 1989 roku. W święto kupców wypada im życzyć dobrego zarobku!
+Dziewictwo to wspaniała cnota, w dzisiejszym świecie niestety niezbyt doceniana, a nawet pogardzana. Święto ma na celu docenić te kobiety, które zachowują czystość dla tego jedynego i walczą z tym krzywdzącym stereotypem.
 
-[Learn more](https://www.kalbi.pl/dzien-kupca)
+[Learn more](https://www.kalbi.pl/dzien-dziewic)
+
+---
+
+## Międzynarodowy Dzień Przeciwdziałania Korupcji
+
+Z ręką na sercu – kto nie zna przynajmniej jednego przypadku korupcji w swoim otoczeniu? Nie mówiąc już o wiadomościach w telewizji, co chwila informujących o tym, że ktoś został złapany na tym nielegalnym procederze. Obchody święta mają przyczynić się do zwalczania i zapobiegania korupcji.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-przeciwdzialania-korupcji)
+
+---
+
+## Międzynarodowy Dzień Pamięci i Godności Ofiar Zbrodni Ludobójstwa oraz Zapobiegania tej Zbrodni
+
+Międzynarodowy Dzień Pamięci i Godności Ofiar Zbrodni Ludobójstwa oraz Zapobiegania tej Zbrodni ma upamiętniać osoby, które zostały brutalnie zamordowane podczas rzezi przeprowadzanych na masową skale. Wiele ofiar nie ma grobów, ale pamięć o nich powinna być zawsze żywa w naszych sercach.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-pamieci-i-godnosci-ofiar-zbrodni-ludobojstwa-oraz-zapobiegania-tej-zbrodni)
+
+---
+
+## Międzynarodowy Dzień Medycyny Weterynaryjnej
+
+Międzynarodowy Dzień Medycyny Weterynaryjnej ustanowiono, aby zaznaczyć istotną rolę jaką odgrywają lekarze weterynarii nie tylko w dbaniu o czworonożnych pupili, ale też o bezpieczeństwo żywności, którą spożywają ludzie.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-medycyny-weterynaryjnej)
 
 ---
 
 
-*Last updated: 2026-12-08 08:58:49 Europe/Warsaw*
+*Last updated: 2026-12-09 07:17:38 Europe/Warsaw*
