@@ -1,30 +1,38 @@
 # 🎉 Today's Unusual Holidays
 
-**December 11, 2026**
+**December 12, 2026**
 
-## Dzień Chruścików
+## Dzień Guzika
 
-Wbrew pozorom to nie święto smacznych wypieków, ale... owadów wodnych. Chruściki są prawnie chronione i spełniają ważną funkcję w procesie biomonitoringu. Pomysłodawcą święta jest Lech Pietrzak, który zaproponował Dzień Chruścików na antenie radiowej Trójki w 2002 roku. Inicjatywa zyskała uznanie i szybko przerodziła się w coroczne wydarzenie.
+Guziki są elementem garderoby, na który zwykle nie zwraca się uwagi dopóki ich nie zabraknie. W Dzień Guzika można nie tylko ubrać bluzkę zapinaną w ten sposób,ale również wymyślić gry dla starszych dzieci z kolorowymi guzikami w roli głównej.
 
-[Learn more](https://www.kalbi.pl/dzien-chruscikow)
-
----
-
-## Międzynarodowy Dzień Terenów Górskich
-
-Pierwsze obchody tego święta odbyły się w 2003 roku. Jego celem jest nie tylko zwrócenie uwagi na znaczenie terenów górskich, ale i problemy ich mieszkańców, takich choćby jak większe koszty utrzymania.
-
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-terenow-gorskich)
+[Learn more](https://www.kalbi.pl/dzien-guzika)
 
 ---
 
-## Międzynarodowy Dzień Tanga
+## Międzynarodowy Dzień Powszechnego Ubezpieczenia Zdrowotnego
 
-Ten zmysłowy taniec to jeden z głównych symboli Argentyny. Święto obchodzone jest w rocznicę urodzin Carlosa Gardela i Julio de Caro, dwóch artystów, którzy przyczynili się do popularności tanga w Argentynie i na świecie.
+Międzynarodowy Dzień Powszechnego Ubezpieczenia Zdrowotnego nie jest świętowany przez wszystkich obywateli. Zadaniem tego wydarzenia jest uświadomienie opinii publicznej, że mimo rozwoju nadal są osoby, których z różnych względów nie stać na opiekę medyczną i cierpią w domach lub na ulicach, bo nie mogą skorzystać z pomocy lekarza.
 
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-tanga)
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-powszechnego-ubezpieczenia-zdrowotnego)
+
+---
+
+## Międzynarodowy Dzień Neutralności
+
+W Międzynarodowym Dniu Neutralności podkreśla się istotne znaczenie pokojowych relacji między krajami. Każdy konflikt zbrojny jest związany z tragedią cywilów do czego w XXI wieku żaden szanujący się polityk nie powinien dopuścić.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-neutralnosci)
+
+---
+
+## Dzień Gwiazdy Betlejemskiej
+
+Dzień Gwiazdy Betlejemskiej to wbrew pozorom nie święto ciała niebieskiego, a rośliny doniczkowej, którą wiele osób ma w domu w okresie Bożego Narodzenia. W tym dniu można pójść do kwiaciarni i zaopatrzyć się w egzemplarz Gwiazdy Betlejemskiej, która jest cudowną ozdobą.
+
+[Learn more](https://www.kalbi.pl/dzien-gwiazdy-betlejemskiej)
 
 ---
 
 
-*Last updated: 2026-12-11 12:52:47 Europe/Warsaw*
+*Last updated: 2026-12-12 12:38:27 Europe/Warsaw*
