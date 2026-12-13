@@ -1,38 +1,38 @@
 # 🎉 Today's Unusual Holidays
 
-**December 12, 2026**
+**December 13, 2026**
 
-## Dzień Guzika
+## Dzień Księgarza
 
-Guziki są elementem garderoby, na który zwykle nie zwraca się uwagi dopóki ich nie zabraknie. W Dzień Guzika można nie tylko ubrać bluzkę zapinaną w ten sposób,ale również wymyślić gry dla starszych dzieci z kolorowymi guzikami w roli głównej.
+To święto zawsze będzie w cieniu rocznicy wybuchu stanu wojennego. Ale księgarzom z pewnością to nie przeszkadza, bo to skromni i inteligentni ludzie. Dziś wszystkim pracownikom księgarni życzymy zadowolenia z wykonywanej pracy i lepszych zarobków.
 
-[Learn more](https://www.kalbi.pl/dzien-guzika)
-
----
-
-## Międzynarodowy Dzień Powszechnego Ubezpieczenia Zdrowotnego
-
-Międzynarodowy Dzień Powszechnego Ubezpieczenia Zdrowotnego nie jest świętowany przez wszystkich obywateli. Zadaniem tego wydarzenia jest uświadomienie opinii publicznej, że mimo rozwoju nadal są osoby, których z różnych względów nie stać na opiekę medyczną i cierpią w domach lub na ulicach, bo nie mogą skorzystać z pomocy lekarza.
-
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-powszechnego-ubezpieczenia-zdrowotnego)
+[Learn more](https://www.kalbi.pl/dzien-ksiegarza)
 
 ---
 
-## Międzynarodowy Dzień Neutralności
+## Dzień Pamięci Ofiar Stanu Wojennego
 
-W Międzynarodowym Dniu Neutralności podkreśla się istotne znaczenie pokojowych relacji między krajami. Każdy konflikt zbrojny jest związany z tragedią cywilów do czego w XXI wieku żaden szanujący się polityk nie powinien dopuścić.
+13 grudnia 1981 roku w Polskiej Rzeczypospolitej Ludowej wprowadzono stan wojenny. W trakcie jego trwania życie straciło około 40 osób, internowano ponad 10 tysięcy działaczy związanych z „Solidarnością”. W rocznicę tego wydarzenia upamiętniamy wszystkich, którzy ponieśli ofiary na rzecz niepodległości naszego kraju oraz swobód narodowych i obywatelskich.
 
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-neutralnosci)
-
----
-
-## Dzień Gwiazdy Betlejemskiej
-
-Dzień Gwiazdy Betlejemskiej to wbrew pozorom nie święto ciała niebieskiego, a rośliny doniczkowej, którą wiele osób ma w domu w okresie Bożego Narodzenia. W tym dniu można pójść do kwiaciarni i zaopatrzyć się w egzemplarz Gwiazdy Betlejemskiej, która jest cudowną ozdobą.
-
-[Learn more](https://www.kalbi.pl/dzien-gwiazdy-betlejemskiej)
+[Learn more](https://www.kalbi.pl/dzien-pamieci-ofiar-stanu-wojennego)
 
 ---
 
+## Światowy Dzień Skrzypiec
 
-*Last updated: 2026-12-12 13:04:08 Europe/Warsaw*
+Radosna data dla wielbicieli muzyki klasycznej to Dzień Skrzypiec. Jego obchody mają zachęcić nowe pokolenia muzyków do gry na tym wdzięcznym instrumencie smyczkowym.
+
+[Learn more](https://www.kalbi.pl/swiatowy-dzien-skrzypiec)
+
+---
+
+## Międzynarodowy Dzień Palenia Świec
+
+Międzynarodowy Dzień Palenia Świec szczególnie dotyczy rodziców zmarłych w różnych okolicznościach dzieci. Na całym świecie w tym dniu o godzinie 19:00 są zapalane świece, aby uczcić pociechy, które odeszły.
+
+[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-palenia-swiec)
+
+---
+
+
+*Last updated: 2026-12-13 10:22:24 Europe/Warsaw*
