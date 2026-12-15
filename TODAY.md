@@ -27,4 +27,4 @@ Od precyzji pomiarów wojskowych metrologów zależy prawidłowa praca sprzętu 
 ---
 
 
-*Last updated: 2026-12-15 16:52:34 Europe/Warsaw*
+*Last updated: 2026-12-15 17:20:57 Europe/Warsaw*
