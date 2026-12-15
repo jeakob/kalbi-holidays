@@ -1,20 +1,30 @@
 # 🎉 Today's Unusual Holidays
 
-**December 14, 2026**
+**December 15, 2026**
 
-## Dzień Małpy
+## Dzień Zamenhofa (Dzień Esperanto)
 
-[Learn more](https://www.kalbi.pl/dzien-malpy)
+15 grudnia cały świat oddaje hołd twórcy języka esperanto Ludwikowi Zamenhofowi. Historia obchodów sięga lat 20. XX wieku, kiedy z inicjatywy grupy intelektualistów i aktywistów esperanckich powołano Dzień Zamenhofa
 
----
-
-## Dzień Pamięci 47 Roninów
-
-W święto bohaterskich roninów warto poznać ich historię – nie tylko jest wciągająca, ale niesie za sobą cenne wartości.
-
-[Learn more](https://www.kalbi.pl/dzien-pamieci-47-roninow)
+[Learn more](https://www.kalbi.pl/dzien-zamenhofa-dzien-esperanto)
 
 ---
 
+## Dzień Herbaty
 
-*Last updated: 2026-12-14 11:22:31 Europe/Warsaw*
+Pierwsze święto herbaty odbyło się w Nowym Delhi (Indie) 15 grudnia 2005 roku. Dziś, pijąc swoją ulubioną herbatę warto zastanowić się nad drogą, jaką przeszła zanim trafiła na nasz stół. A z pewnością była długa i ciekawa. W ten sposób organizatorzy tego święta chcą zwrócić uwagę na branżę „herbacianą”.
+
+[Learn more](https://www.kalbi.pl/dzien-herbaty)
+
+---
+
+## Święto Służby Metrologii Wojskowej
+
+Od precyzji pomiarów wojskowych metrologów zależy prawidłowa praca sprzętu i uzbrojenia. Pierwsze w naszym kraju wojskowe laboratorium zajmujące się metrologią powstało w 1961 roku w Zielonce koło Warszawy. Święto ustanowił Minister Obrony Narodowej w 2013 roku.
+
+[Learn more](https://www.kalbi.pl/swieto-sluzby-metrologii-wojskowej)
+
+---
+
+
+*Last updated: 2026-12-15 16:52:34 Europe/Warsaw*
