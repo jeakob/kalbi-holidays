@@ -1,8 +1,8 @@
 # 🎉 Today's Unusual Holidays
 
-**December 24, 2026**
+**December 25, 2026**
 
 No unusual holidays today.
 
 
-*Last updated: 2026-12-24 03:59:07 Europe/Warsaw*
+*Last updated: 2026-12-25 03:02:06 Europe/Warsaw*
