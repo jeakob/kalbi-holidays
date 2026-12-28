@@ -1,28 +1,14 @@
 # 🎉 Today's Unusual Holidays
 
-**December 27, 2026**
+**December 28, 2026**
 
-## Narodowy Dzień Zwycięskiego Powstania Wielkopolskiego
+## Dzień Gry w Karty
 
-[Learn more](https://www.kalbi.pl/narodowy-dzien-zwycieskiego-powstania-wielkopolskiego)
+Makao, Poker, Kanasta, Brydż, Tysiąc i wiele innych gier karcianych ma dziś swoje święto.
 
----
-
-## Dzień Keksa
-
-Proste do zrobienia i niezwykle smaczne ciasto z kandyzowanymi owocami w środku skradnie podniebienie nawet najbardziej wymagających osób. W Dzień Keksa warto wziąć prostokątną foremkę, zrobić ciasto biszkoptowe i upiec je w piekarniku, a potem do wieczora zajadać się pysznym deserem.
-
-[Learn more](https://www.kalbi.pl/dzien-keksa)
-
----
-
-## Międzynarodowy Dzień Gotowości na Epidemię
-
-Międzynarodowy Dzień Gotowości na Epidemię przypada 27 grudnia. To dzień ONZ przypominający o znaczeniu nadzoru epidemiologicznego, szybkiego reagowania, szczepień, diagnostyki i odpornych systemów zdrowia.
-
-[Learn more](https://www.kalbi.pl/miedzynarodowy-dzien-gotowosci-na-epidemie)
+[Learn more](https://www.kalbi.pl/dzien-gry-w-karty)
 
 ---
 
 
-*Last updated: 2026-12-27 03:09:35 Europe/Warsaw*
+*Last updated: 2026-12-28 02:51:08 Europe/Warsaw*
