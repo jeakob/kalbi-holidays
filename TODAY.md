@@ -11,4 +11,4 @@ Makao, Poker, Kanasta, Brydż, Tysiąc i wiele innych gier karcianych ma dziś s
 ---
 
 
-*Last updated: 2026-12-28 02:51:08 Europe/Warsaw*
+*Last updated: 2026-12-28 03:34:47 Europe/Warsaw*
