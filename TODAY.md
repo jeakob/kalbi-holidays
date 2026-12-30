@@ -1,8 +1,14 @@
 # 🎉 Today's Unusual Holidays
 
-**December 29, 2026**
+**December 30, 2026**
 
-No unusual holidays today.
+## Dzień Serka Wiejskiego
+
+Ten twarożek produkowany z mleka krowiego o ziarnistej konsystencji ma bogate tradycje i jest popularny na całym świecie. 30 grudnia, kiedy przejadły nam się już świąteczno-noworoczne potrawy, może okazać się prawdziwym wybawieniem.
+
+[Learn more](https://www.kalbi.pl/dzien-serka-wiejskiego)
+
+---
 
 
-*Last updated: 2026-12-29 05:31:11 Europe/Warsaw*
+*Last updated: 2026-12-30 03:20:46 Europe/Warsaw*
