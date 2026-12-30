@@ -11,4 +11,4 @@ Ten twarożek produkowany z mleka krowiego o ziarnistej konsystencji ma bogate t
 ---
 
 
-*Last updated: 2026-12-30 03:20:46 Europe/Warsaw*
+*Last updated: 2026-12-30 04:11:30 Europe/Warsaw*
